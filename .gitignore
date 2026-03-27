@@ -1,0 +1,9 @@
+*.mp4
+*.zip
+*.avi
+*.mov
+*.jpg
+*.png
+venv/
+__pycache__/
+*.pyc
