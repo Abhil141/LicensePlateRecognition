@@ -3,4 +3,3 @@ ultralytics
 pytesseract
 numpy
 Pillow
-imutils
